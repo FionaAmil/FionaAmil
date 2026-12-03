@@ -1,6 +1,9 @@
 
 # Hello, I'm Fiona Joy M. Amil!
- **BS Information Technology Student | Aspiring IT Professional**
+<p align="center">
+  <img src="formal-photo.jpg" width="180" alt="Fiona Amil">
+</p>
+
 
 ## About Me
 I am Fiona Joy M. Amil, with an interest in coding and the passion to master database management. I enjoy learning how things work, solving problems, and finding ways to turn ideas into practical solutions. Through my journey in IT, I continue to develop my technical skills, explore new technologies, and improve the way I approach challenges.
